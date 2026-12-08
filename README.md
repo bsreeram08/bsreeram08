@@ -3,7 +3,6 @@
 <p align="center">
   <a href="https://sreerams.in"><img src="https://img.shields.io/badge/sreerams.in-0e0e0c?style=for-the-badge&logo=googlechrome&logoColor=f3f1ec" alt="Website"></a>
   <a href="https://www.linkedin.com/in/bsreeram08/"><img src="https://img.shields.io/badge/LinkedIn-0e0e0c?style=for-the-badge&logo=linkedin&logoColor=f3f1ec" alt="LinkedIn"></a>
-  <a href="https://twitter.com/bsreeram081999"><img src="https://img.shields.io/badge/@bsreeram081999-0e0e0c?style=for-the-badge&logo=x&logoColor=f3f1ec" alt="X"></a>
   <a href="mailto:me@sreerams.in"><img src="https://img.shields.io/badge/me@sreerams.in-b83230?style=for-the-badge&logo=maildotru&logoColor=f3f1ec" alt="Email"></a>
 </p>
 
